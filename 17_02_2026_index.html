@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Document</title>
+  <script src="https://unpkg.com/vue@3"></script>
+</head>
+<body>
+  <div id="root">
+    <input v-model='num'>
+    <br>
+    
+    <div v-if='num % 2 == 0 && num!=0'>чётно</div>
+    <div v-if='num % 2 != 0'>нечётно</div>
+    
+  </div>
+  <script>
+    Vue.createApp({
+    data() {
+        return {
+            num: ''
+        }
+    }
+    }).mount('#root')
+  </script>
+</body>
+</html>
